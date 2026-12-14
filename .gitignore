@@ -1,0 +1,10 @@
+.DS_Store
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+kubeconfig*
+talosconfig
+secrets.yaml
+*.key
+*.pem
