@@ -27,10 +27,15 @@ Collected with `scripts/inventory.sh` (Linux) or `scripts/inventory.ps1` (Window
 - **Power:** 400 W charger; battery at about 84% of design capacity. Cap charging at 60-80% for always-on use
 - **Notes:** no "power on after AC loss" setting, so it needs a manual boot after an outage
 
-### Node 2: Lenovo ThinkPad (model to confirm from the bottom label)
+### Control plane: Lenovo ThinkPad X1 Extreme Gen 2 (2020, type 20QV)
 
-- Intel Core i7. Currently fails to boot: a broken dual-boot Linux install (kernel panic, `VFS: Unable to mount root fs on unknown-block(0,0)`). To be wiped.
-- Specs to collect once it boots from a live USB.
+- **CPU:** Intel Core i7, 9th gen (exact model to read once it boots)
+- **RAM:** 2 SO-DIMM slots, DDR4 (size to read once it boots)
+- **Disks:** 2 M.2 NVMe slots
+- **GPU:** NVIDIA GTX 1650 Max-Q (not used by the cluster)
+- **Network:** no Ethernet port: needs a USB-C 2.5GbE adapter (Realtek RTL8156B)
+- **Ports:** 2 x Thunderbolt 3, 2 x USB-A, HDMI
+- **State:** a broken dual-boot Linux install (kernel panic, `VFS: Unable to mount root fs on unknown-block(0,0)`). To be wiped.
 
 ### Power: Powervar Synergy III UPS (ACDEF700-11)
 
@@ -41,7 +46,7 @@ Collected with `scripts/inventory.sh` (Linux) or `scripts/inventory.ps1` (Window
 
 - **Modem:** Hitron CODA56 (DOCSIS 3.1 cable, 2.5GbE port)
 - **Gateway:** UniFi Cloud Gateway Max (2.5GbE WAN + 4 x 2.5GbE LAN), can carry a separate VLAN for the lab
-- **Wi-Fi:** UniFi access point on a PoE injector (model to confirm)
+- **Wi-Fi:** UniFi U7 Pro XG (Wi-Fi 7, 10GbE uplink) on a PoE injector
 
 ### Collecting the inventory
 
