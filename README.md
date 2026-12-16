@@ -37,9 +37,12 @@ Collected with `scripts/inventory.sh` (Linux) or `scripts/inventory.ps1` (Window
 - **Ports:** 2 x Thunderbolt 3, 2 x USB-A, HDMI
 - **State:** a broken dual-boot Linux install (kernel panic, `VFS: Unable to mount root fs on unknown-block(0,0)`). To be wiped.
 
-### Mac mini (specs to collect)
+### Ops box: Mac mini (2024)
 
-- Role decided once its chip, RAM, disk and Ethernet are known: a worker, a VM host, or the box for monitoring.
+- Apple M4, 24 GB unified memory, 256 GB SSD, built-in Ethernet (Gigabit unless it has the 10GbE option), macOS 26.
+- Apple Silicon, so it can't run Talos on bare metal.
+- Role: the ops box outside the cluster. Monitoring and alerting live here so they keep working when the cluster breaks, which the outage drills depend on. It is also the admin and jump host (talosctl, kubectl, the drill tooling) and draws a few watts idle, so it stays on.
+- Later, optional (Phase 2): a Talos VM on it as a third control-plane node, for etcd quorum and HA practice for the CKA.
 
 ### Power: Powervar Synergy III UPS (ACDEF700-11)
 
