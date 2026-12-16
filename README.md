@@ -37,6 +37,10 @@ Collected with `scripts/inventory.sh` (Linux) or `scripts/inventory.ps1` (Window
 - **Ports:** 2 x Thunderbolt 3, 2 x USB-A, HDMI
 - **State:** a broken dual-boot Linux install (kernel panic, `VFS: Unable to mount root fs on unknown-block(0,0)`). To be wiped.
 
+### Mac mini (specs to collect)
+
+- Role decided once its chip, RAM, disk and Ethernet are known: a worker, a VM host, or the box for monitoring.
+
 ### Power: Powervar Synergy III UPS (ACDEF700-11)
 
 - 700 VA / 630 W, 120 V, 6 outlets (3 in a programmable group), USB port and a slot for a network card
